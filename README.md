@@ -16,7 +16,7 @@ I enjoy working across the stack, contributing to open source, and turning ideas
 -  Currently exploring LLM applications, RAG systems and scalable software architecture.
 -  Open-source contributor who enjoys debugging, testing and collaborating on real-world codebases.
 
-### 🛠️ Tech Stack
+### Tech Stack
 
 **Languages**
 
@@ -38,7 +38,7 @@ TensorFlow · Keras · Scikit-learn · LangChain · RAG · LLM APIs
 
 Git · GitHub · JWT · Postman
 
-### 🚀 Featured Projects
+### Featured Projects
 
 | Project | Description | Technologies |
 |---|---|---|
@@ -72,4 +72,4 @@ Some projects I've contributed to:
 
 ---
 
-*Always learning, building, and contributing.* 🚀
+*Always learning, building, and contributing.* 
