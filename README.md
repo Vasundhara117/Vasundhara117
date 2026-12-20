@@ -2,7 +2,7 @@
 
 ### Computer Science Undergraduate | Software Engineering | Applied AI
 
-I'm a Computer Science undergraduate at **Vasavi College of Engineering**, interested in building practical software, designing backend systems, and exploring how AI can solve real-world problems.
+I'm a Computer Science undergraduate, interested in building practical software, designing backend systems, and exploring how AI can solve real-world problems.
 
 I enjoy working across the stack, contributing to open source, and turning ideas into working applications.
 
@@ -67,7 +67,6 @@ Some projects I've contributed to:
 
 ### Let's Connect
 
-- **GitHub:** [@Vasundhara117](https://github.com/Vasundhara117)
 - **LinkedIn:** [Vasundhara Devi](https://www.linkedin.com/in/vasundhara-devi/)
 
 ---
